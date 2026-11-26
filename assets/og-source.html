@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    width:1200px;height:630px;overflow:hidden;
+    background:#F7F3EA;color:#15191C;
+    font-family:"Inter",Arial,sans-serif;
+    position:relative;
+  }
+  .glow{position:absolute;width:760px;height:760px;right:-190px;top:-140px;
+    background:radial-gradient(closest-side,rgba(155,75,43,.16),transparent 72%);}
+  .ring{position:absolute;width:470px;height:470px;border:1px solid rgba(21,25,28,.18);border-radius:50%;right:40px;top:80px}
+  .ring:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:#9B4B2B;top:16%;left:6%}
+  .mono{position:absolute;right:112px;top:170px;font-family:"Fraunces",Georgia,serif;font-size:250px;line-height:1;color:rgba(155,75,43,.12);letter-spacing:-.07em}
+  .frame{position:absolute;inset:0;padding:56px 68px;display:flex;flex-direction:column}
+  .top{display:flex;align-items:center;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:38px;height:38px;display:grid;place-items:center}
+  .brandname{font-family:"Fraunces",Georgia,serif;font-size:29px;letter-spacing:-.02em;font-weight:500}
+  .nav{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#586166}
+  .headline{position:relative;z-index:2;margin-top:72px;max-width:750px}
+  h1{font-family:"Fraunces",Georgia,serif;font-size:87px;font-weight:400;line-height:.98;letter-spacing:-.035em}
+  h1 em{display:block;font-size:.62em;color:#9B4B2B;font-style:italic;margin-top:.18em;letter-spacing:-.02em}
+  .sub{margin-top:34px;font-size:20px;line-height:1.5;color:#586166;max-width:560px}
+  .bottom{position:absolute;left:68px;right:68px;bottom:44px;display:flex;align-items:flex-end;justify-content:space-between;border-top:1px solid rgba(21,25,28,.16);padding-top:20px}
+  .tags{display:flex;gap:26px;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#586166}
+  .tags span:before{content:"— ";color:#9B4B2B}
+  .url{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9B4B2B}
+  .wave{position:absolute;right:90px;bottom:150px;display:flex;align-items:center;gap:4px;height:70px;color:#9B4B2B;opacity:.75}
+  .wave span{width:3px;background:currentColor;border-radius:2px}
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="ring"></div>
+  <div class="mono">FW</div>
+  <div class="frame">
+    <div class="top">
+      <div class="brand">
+        <span class="mark">
+          <svg width="38" height="38" viewBox="0 0 28 28" fill="none">
+            <path d="M5 11.5v5M9.5 7.5v13M14 4v20M18.5 8.5v11M23 12.5v3" stroke="#15191C" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M14 4v20" stroke="#9B4B2B" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brandname">Fidato's Work</span>
+      </div>
+      <div class="nav">Faceless content studio</div>
+    </div>
+
+    <div class="headline">
+      <h1>Turn voice memos into structured cards.<em>Without camera pressure.</em></h1>
+    </div>
+    <div class="sub">Expert voice notes become publish-ready visual cards and polished audio — structured, designed, and unmistakably yours.</div>
+
+    <div class="wave">
+      <span style="height:18px"></span><span style="height:34px"></span><span style="height:52px"></span><span style="height:28px"></span><span style="height:64px"></span><span style="height:40px"></span><span style="height:58px"></span><span style="height:24px"></span><span style="height:46px"></span><span style="height:32px"></span><span style="height:56px"></span><span style="height:20px"></span><span style="height:38px"></span><span style="height:48px"></span><span style="height:26px"></span>
+    </div>
+
+    <div class="bottom">
+      <div class="tags"><span>Voice notes in</span><span>Card sets &amp; audio out</span><span>No camera</span></div>
+      <div class="url">Fidato's Work</div>
+    </div>
+  </div>
+</body>
+</html>
